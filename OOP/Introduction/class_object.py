@@ -421,3 +421,6 @@
 # emp1.display()
 # emp2.display()
 # 
+
+
+# counter class in python
