@@ -447,27 +447,28 @@
 
 
 # mutable class-level list
-class Team:
-    # Mutable class variable (shared list across all instances)
-    members = []
+# class Team:
+#     # Mutable class variable (shared list across all instances)
+#     members = []
 
-    def __init__(self, team_name):
-        self.team_name = team_name
+#     def __init__(self, team_name):
+#         self.team_name = team_name
 
-    def add_member(self, member_name):
-        # Modifies the shared list in-place
-        self.members.append(member_name)
+#     def add_member(self, member_name):
+#         # Modifies the shared list in-place
+#         self.members.append(member_name)
 
 
-# Create two separate Team objects
-team_alpha = Team("Alpha")
-team_beta = Team("Beta")
+# # Create two separate Team objects
+# team_alpha = Team("Alpha")
+# team_beta = Team("Beta")
 
-# Modify the list using two different objects
-team_alpha.add_member("Aarav")
-team_beta.add_member("Priya")
+# # Modify the list using two different objects
+# team_alpha.add_member("Aarav")
+# team_beta.add_member("Priya")
 
-# Observe the result across both objects and the class
-print("Alpha members:", team_alpha.members)
-print("Beta members: ", team_beta.members)
-print("Class members:", Team.members)
+# # Observe the result across both objects and the class
+# print("Alpha members:", team_alpha.members)
+# print("Beta members: ", team_beta.members)
+# print("Class members:", Team.members)
+# 
