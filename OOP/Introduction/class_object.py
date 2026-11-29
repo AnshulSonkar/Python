@@ -424,3 +424,23 @@
 
 
 # counter class in python
+class Counter:
+    # Class variable (tracks total instances across the class)
+    count = 0
+
+    def __init__(self):
+        # Increment the shared class variable every time a new object is created
+        Counter.count += 1
+
+    @classmethod
+    def get_count(cls):
+        return cls.count
+
+
+# Example usage
+c1 = Counter()
+c2 = Counter()
+c3 = Counter()
+
+print(f"Total objects created: {Counter.count}")
+
