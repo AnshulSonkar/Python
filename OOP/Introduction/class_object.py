@@ -374,3 +374,26 @@
 # print(student1.subjects)
 # print(student2.subjects)
 # 
+
+
+# Practise Ques
+# Student class in Python
+class Student:
+    # Class variable (shared by all instances)
+    college = "National Institute of Technology"
+
+    def __init__(self, name, roll_number):
+        # Instance variables (unique to each instance)
+        self.name = name
+        self.roll_number = roll_number
+
+    def display(self):
+        print(f"Name: {self.name}, Roll No: {self.roll_number}, College: {Student.college}")
+
+
+# Example usage
+student1 = Student("Aarav", 101)
+student2 = Student("Priya", 102)
+
+student1.display()
+student2.display()
