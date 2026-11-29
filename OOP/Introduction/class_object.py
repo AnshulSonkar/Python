@@ -401,22 +401,23 @@
 
 
 # Employee class in Python
-class Employee:
-    # Class variable (shared across all employees)
-    company_name = "TechCorp India"
+# class Employee:
+#     # Class variable (shared across all employees)
+#     company_name = "TechCorp India"
 
-    def __init__(self, name, salary):
-        # Instance variables (unique to each employee)
-        self.name = name
-        self.salary = salary
+#     def __init__(self, name, salary):
+#         # Instance variables (unique to each employee)
+#         self.name = name
+#         self.salary = salary
 
-    def display(self):
-        print(f"Employee: {self.name}, Salary: ₹{self.salary:,}, Company: {Employee.company_name}")
+#     def display(self):
+#         print(f"Employee: {self.name}, Salary: ₹{self.salary:,}, Company: {Employee.company_name}")
 
 
-# Example usage
-emp1 = Employee("Rohan", 75000)
-emp2 = Employee("Ananya", 85000)
+# # Example usage
+# emp1 = Employee("Rohan", 75000)
+# emp2 = Employee("Ananya", 85000)
 
-emp1.display()
-emp2.display()
+# emp1.display()
+# emp2.display()
+# 
