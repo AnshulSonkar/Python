@@ -472,3 +472,24 @@
 # print("Beta members: ", team_beta.members)
 # print("Class members:", Team.members)
 # 
+
+
+# Practise Ques
+# Employee Class
+class Employee:
+    # Class variable (shared across all employees)
+    company_name = "TechCorp India"
+
+    def __init__(self, name, salary):
+        # Instance variables (unique to each employee)
+        self.name = name
+        self.salary = salary
+
+    def display(self):
+        print(f"Employee: {self.name}, Salary: ₹{self.salary:,}, Company: {Employee.company_name}")
+
+emp1 = Employee("Rohan", 75000)
+emp2 = Employee("Ananya", 85000)
+
+emp1.display()
+emp2.display()
