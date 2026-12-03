@@ -518,3 +518,7 @@
 
 # student2.display()
 # 
+
+
+# Class Methods (cls)
+# A class method works with the class itself rather than an individual object. 
