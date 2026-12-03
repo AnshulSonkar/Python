@@ -497,3 +497,23 @@
 
 # Instance Methods (self)
 # An instance method is a method that works with the individual object's data (instance variables).
+
+# Example
+class Student:
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
+
+
+student1 = Student("Rohit", 21)
+student2 = Student("Rahul", 22)
+
+student1.display()
+print()
+
+student2.display()
