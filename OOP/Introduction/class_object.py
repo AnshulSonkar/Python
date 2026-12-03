@@ -493,3 +493,7 @@
 
 # emp1.display()
 # emp2.display()
+
+
+# Instance Methods (self)
+# An instance method is a method that works with the individual object's data (instance variables).
