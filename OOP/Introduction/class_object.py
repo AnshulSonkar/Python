@@ -522,3 +522,22 @@
 
 # Class Methods (cls)
 # A class method works with the class itself rather than an individual object. 
+# Example
+class Employee:
+
+    company = "Google"
+
+    @classmethod
+    def change_company(cls, new_company):
+        cls.company = new_company
+
+    @classmethod
+    def display_company(cls):
+        print("Company:", cls.company)
+
+
+Employee.display_company()
+
+Employee.change_company("Microsoft")
+
+Employee.display_company()
