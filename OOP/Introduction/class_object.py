@@ -569,7 +569,10 @@
 
 
 # @staticmethod
-@staticmethod
-def method_name():
-    pass
+# @staticmethod
+# def method_name():
+#     pass
 
+
+# Practical Example 1: Employee Management
+# Let's combine all three methods in one class.
