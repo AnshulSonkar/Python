@@ -562,3 +562,7 @@
 
 
 # Understanding Decorators
+# @classmethod
+@classmethod
+def method_name(cls):
+    pass
