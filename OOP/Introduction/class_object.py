@@ -601,7 +601,7 @@
 #         return salary > 0
 
 
-# emp1 = Employee("Anshul", 50000)
+# emp1 = Employee("Rohit", 50000)
 
 # emp1.display()
 
@@ -616,3 +616,5 @@
 # print(Employee.is_valid_salary(50000))
 # print(Employee.is_valid_salary(-100))
 # 
+
+
