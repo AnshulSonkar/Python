@@ -568,3 +568,8 @@
 #     pass
 
 
+# @staticmethod
+@staticmethod
+def method_name():
+    pass
+
