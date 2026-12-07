@@ -576,3 +576,43 @@
 
 # Practical Example 1: Employee Management
 # Let's combine all three methods in one class.
+# class Employee:
+
+#     company = "Google"
+
+#     def __init__(self, name, salary):
+#         self.name = name
+#         self.salary = salary
+
+#     # Instance Method
+#     def display(self):
+#         print("Employee:", self.name)
+#         print("Salary:", self.salary)
+#         print("Company:", Employee.company)
+
+#     # Class Method
+#     @classmethod
+#     def change_company(cls, company_name):
+#         cls.company = company_name
+
+#     # Static Method
+#     @staticmethod
+#     def is_valid_salary(salary):
+#         return salary > 0
+
+
+# emp1 = Employee("Anshul", 50000)
+
+# emp1.display()
+
+# print("\nChanging Company...")
+
+# Employee.change_company("Microsoft")
+
+# emp1.display()
+
+# print("\nSalary Validation:")
+
+# print(Employee.is_valid_salary(50000))
+# print(Employee.is_valid_salary(-100))
+# 
