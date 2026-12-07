@@ -618,3 +618,64 @@
 # 
 
 
+# Practical Example 2: Bank Account
+class BankAccount:
+
+    bank_name = "SBI"
+
+    def __init__(self, holder, balance):
+        self.holder = holder
+        self.balance = balance
+
+    # Instance Method
+    def deposit(self, amount):
+
+        if amount > 0:
+            self.balance += amount
+            print("Deposit Successful!")
+
+        else:
+            print("Invalid Amount!")
+
+    # Instance Method
+    def withdraw(self, amount):
+
+        if 0 < amount <= self.balance:
+            self.balance -= amount
+            print("Withdrawal Successful!")
+
+        else:
+            print("Insufficient Balance!")
+
+    # Class Method
+    @classmethod
+    def change_bank(cls, new_name):
+        cls.bank_name = new_name
+
+    # Static Method
+    @staticmethod
+    def validate_amount(amount):
+        return amount > 0
+
+    def display(self):
+        print("\nAccount Holder:", self.holder)
+        print("Bank:", self.bank_name)
+        print("Balance:", self.balance)
+
+
+account1 = BankAccount("Rohit", 10000)
+
+account1.display()
+
+account1.deposit(5000)
+
+account1.withdraw(2000)
+
+account1.display()
+
+print("\nValidation:", BankAccount.validate_amount(500))
+
+BankAccount.change_bank("HDFC")
+
+account1.display()
+
