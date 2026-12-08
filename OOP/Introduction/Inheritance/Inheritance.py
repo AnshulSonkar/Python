@@ -112,3 +112,7 @@
 # obj.car()
 # obj.bike()
 # 
+
+
+# Hierarchical Inheritance
+# When multiple child classes inherit from the same parent class, it is called Hierarchical Inheritance.
