@@ -88,26 +88,27 @@
 
 
 # Multilevel Inheritance
-class Grandfather:
+# class Grandfather:
 
-    def house(self):
-        print("Grandfather has a house")
-
-
-class Father(Grandfather):
-
-    def car(self):
-        print("Father has a car")
+#     def house(self):
+#         print("Grandfather has a house")
 
 
-class Son(Father):
+# class Father(Grandfather):
 
-    def bike(self):
-        print("Son has a bike")
+#     def car(self):
+#         print("Father has a car")
 
 
-obj = Son()
+# class Son(Father):
 
-obj.house()
-obj.car()
-obj.bike()
+#     def bike(self):
+#         print("Son has a bike")
+
+
+# obj = Son()
+
+# obj.house()
+# obj.car()
+# obj.bike()
+# 
