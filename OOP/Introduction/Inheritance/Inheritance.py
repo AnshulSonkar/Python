@@ -116,39 +116,40 @@
 
 # Hierarchical Inheritance
 # When multiple child classes inherit from the same parent class, it is called Hierarchical Inheritance.
-class Animal:
+# class Animal:
 
-    def eat(self):
-        print("Animal is eating")
-
-
-class Dog(Animal):
-
-    def bark(self):
-        print("Dog is barking")
+#     def eat(self):
+#         print("Animal is eating")
 
 
-class Cat(Animal):
+# class Dog(Animal):
 
-    def meow(self):
-        print("Cat is meowing")
-
-
-class Cow(Animal):
-
-    def moaa(self):
-        print("Cow is mooing")
+#     def bark(self):
+#         print("Dog is barking")
 
 
-dog = Dog()
-cat = Cat()
-cow = Cow()
+# class Cat(Animal):
 
-dog.eat()
-dog.bark()
+#     def meow(self):
+#         print("Cat is meowing")
 
-cat.eat()
-cat.meow()
 
-cow.eat()
-cow.moaa()
+# class Cow(Animal):
+
+#     def moaa(self):
+#         print("Cow is mooing")
+
+
+# dog = Dog()
+# cat = Cat()
+# cow = Cow()
+
+# dog.eat()
+# dog.bark()
+
+# cat.eat()
+# cat.meow()
+
+# cow.eat()
+# cow.moaa()
+# 
