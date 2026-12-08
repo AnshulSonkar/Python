@@ -65,3 +65,22 @@
 
 # Method Resolution Order (MRO)
 # Python uses MRO (Method Resolution Order) to decide which method gets called.
+class Father:
+
+    def show(self):
+        print("Father method")
+
+
+class Mother:
+
+    def show(self):
+        print("Mother method")
+
+
+class Child(Father, Mother):
+    pass
+
+
+obj = Child()
+
+obj.show()
