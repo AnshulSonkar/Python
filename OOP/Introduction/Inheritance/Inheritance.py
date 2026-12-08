@@ -37,3 +37,27 @@
 
 
 # Multiple Inheritance
+# class Father:
+
+#     def skills1(self):
+#         print("Father: Driving")
+
+
+# class Mother:
+
+#     def skills2(self):
+#         print("Mother: Cooking")
+
+
+# class Child(Father, Mother):
+
+#     def own_skill(self):
+#         print("Child: Programming")
+
+
+# obj = Child()
+
+# obj.skills1()
+# obj.skills2()
+# obj.own_skill()
+# 
