@@ -157,33 +157,34 @@
 
 # Hybrid Inheritance
 # Hybrid inheritance is a combination of two or more types of inheritance.
-class A:
+# class A:
 
-    def show_A(self):
-        print("Class A")
-
-
-class B(A):
-
-    def show_B(self):
-        print("Class B")
+#     def show_A(self):
+#         print("Class A")
 
 
-class C(A):
+# class B(A):
 
-    def show_C(self):
-        print("Class C")
-
-
-class D(B, C):
-
-    def show_D(self):
-        print("Class D")
+#     def show_B(self):
+#         print("Class B")
 
 
-obj = D()
+# class C(A):
 
-obj.show_A()
-obj.show_B()
-obj.show_C()
-obj.show_D()
+#     def show_C(self):
+#         print("Class C")
+
+
+# class D(B, C):
+
+#     def show_D(self):
+#         print("Class D")
+
+
+# obj = D()
+
+# obj.show_A()
+# obj.show_B()
+# obj.show_C()
+# obj.show_D()
+# 
