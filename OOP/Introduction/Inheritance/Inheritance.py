@@ -191,3 +191,4 @@
 
 
 # The super() Function
+# The super() function allows a child class to access methods or constructors from its parent class according to Python's Method Resolution Order.
