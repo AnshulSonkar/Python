@@ -34,3 +34,6 @@
 
 # dog.eat()
 # dog.bark()
+
+
+# Multiple Inheritance
