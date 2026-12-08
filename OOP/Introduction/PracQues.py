@@ -66,5 +66,28 @@
 # 
 
 
+# Q3s
+# class Temperature:
+#     def __init__(self, celsius):
+#         self.celsius = celsius
+
+#     @staticmethod
+#     def celsius_to_fahrenheit(celsius):
+#         return (9 / 5) * celsius + 32
+
+   
+#     def to_fahrenheit(self):
+#         return Temperature.celsius_to_fahrenheit(self.celsius)
+
+
+
+# temp_f = Temperature.celsius_to_fahrenheit(25)
+# print(f"25°C in Fahrenheit is: {temp_f}°F")  
+
+# temp_obj = Temperature(100)
+# print(f"100°C in Fahrenheit is: {temp_obj.to_fahrenheit()}°F")  
+# 
+
+
 
 
