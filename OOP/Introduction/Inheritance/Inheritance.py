@@ -61,3 +61,7 @@
 # obj.skills2()
 # obj.own_skill()
 # 
+
+
+# Method Resolution Order (MRO)
+# Python uses MRO (Method Resolution Order) to decide which method gets called.
