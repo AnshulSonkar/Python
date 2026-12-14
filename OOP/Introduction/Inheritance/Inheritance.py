@@ -214,7 +214,28 @@
 #         print("Age:", self.age)
 
 
-# obj = Child("Anshul", 21)
+# obj = Child("Rahul", 21)
 
 # obj.show()
 # 
+
+
+# Using super() with a method
+class Parent:
+
+    def show(self):
+        print("Parent method")
+
+
+class Child(Parent):
+
+    def show(self):
+
+        super().show()
+
+        print("Child method")
+
+
+obj = Child()
+
+obj.show()
