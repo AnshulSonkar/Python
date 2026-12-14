@@ -221,21 +221,22 @@
 
 
 # Using super() with a method
-class Parent:
+# class Parent:
 
-    def show(self):
-        print("Parent method")
-
-
-class Child(Parent):
-
-    def show(self):
-
-        super().show()
-
-        print("Child method")
+#     def show(self):
+#         print("Parent method")
 
 
-obj = Child()
+# class Child(Parent):
 
-obj.show()
+#     def show(self):
+
+#         super().show()
+
+#         print("Child method")
+
+
+# obj = Child()
+
+# obj.show()
+# 
