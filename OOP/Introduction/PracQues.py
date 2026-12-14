@@ -89,5 +89,65 @@
 # 
 
 
+# Q4s
+# class BankAccount:
+    
+#     bank_name = "State Bank of India"
+
+#     def __init__(self, account_holder, balance=0):
+#         self.account_holder = account_holder
+#         self.balance = balance
+
+   
+#     @staticmethod
+#     def validate_amount(amount):
+#         return isinstance(amount, (int, float)) and amount > 0
+
+    
+#     def deposit(self, amount):
+#         if not self.validate_amount(amount):
+#             print("Invalid deposit amount.")
+#             return
+#         self.balance += amount
+#         print(f"Deposited ₹{amount}. New balance: ₹{self.balance}")
+
+    
+#     def withdraw(self, amount):
+#         if not self.validate_amount(amount):
+#             print("Invalid withdrawal amount.")
+#             return
+#         if amount > self.balance:
+#             print("Insufficient funds.")
+#             return
+#         self.balance -= amount
+#         print(f"Withdrew ₹{amount}. New balance: ₹{self.balance}")
+
+#     # Class method: modifies class-level state for all accounts
+#     @classmethod
+#     def change_bank_name(cls, new_name):
+#         cls.bank_name = new_name
+#         print(f"Bank name updated to: {cls.bank_name}")
+
+
+# # --- Example Usage ---
+# acc1 = BankAccount("Rohan", 5000)
+# acc2 = BankAccount("Priya", 2000)
+
+
+# acc1.deposit(1500)      
+# acc1.withdraw(2000)    
+# acc1.withdraw(-100)    
+
+
+# print(BankAccount.validate_amount(500))   
+# print(BankAccount.validate_amount(-50))  
+
+
+# BankAccount.change_bank_name("National Trust Bank")
+# print(acc1.bank_name)   
+# print(acc2.bank_name)   
+# 
+
+
 
 
