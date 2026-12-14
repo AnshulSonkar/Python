@@ -192,28 +192,29 @@
 
 # The super() Function
 # The super() function allows a child class to access methods or constructors from its parent class according to Python's Method Resolution Order.
-class Parent:
+# class Parent:
 
-    def __init__(self, name):
-        self.name = name
+#     def __init__(self, name):
+#         self.name = name
 
-    def display(self):
-        print("Name:", self.name)
-
-
-class Child(Parent):
-
-    def __init__(self, name, age):
-
-        super().__init__(name)
-
-        self.age = age
-
-    def show(self):
-        print("Name:", self.name)
-        print("Age:", self.age)
+#     def display(self):
+#         print("Name:", self.name)
 
 
-obj = Child("Anshul", 21)
+# class Child(Parent):
 
-obj.show()
+#     def __init__(self, name, age):
+
+#         super().__init__(name)
+
+#         self.age = age
+
+#     def show(self):
+#         print("Name:", self.name)
+#         print("Age:", self.age)
+
+
+# obj = Child("Anshul", 21)
+
+# obj.show()
+# 
