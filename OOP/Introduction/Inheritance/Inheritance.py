@@ -243,26 +243,84 @@
 
 
 # Method Overriding
-class Animal:
+# class Animal:
 
-    def sound(self):
-        print("Animal makes a sound")
-
-
-class Dog(Animal):
-
-    def sound(self):
-        print("Dog barks")
+#     def sound(self):
+#         print("Animal makes a sound")
 
 
-class Cat(Animal):
+# class Dog(Animal):
 
-    def sound(self):
-        print("Cat meows")
+#     def sound(self):
+#         print("Dog barks")
 
 
-dog = Dog()
-cat = Cat()
+# class Cat(Animal):
 
-dog.sound()
-cat.sound()
+#     def sound(self):
+#         print("Cat meows")
+
+
+# dog = Dog()
+# cat = Cat()
+
+# dog.sound()
+# cat.sound()
+# 
+
+
+# Practical Project: Employee Management System
+class Employee:
+
+    def __init__(self, name, salary):
+
+        self.name = name
+        self.salary = salary
+
+    def display(self):
+
+        print("Employee:", self.name)
+        print("Salary:", self.salary)
+
+
+class Developer(Employee):
+
+    def __init__(self, name, salary, language):
+
+        super().__init__(name, salary)
+
+        self.language = language
+
+    def display(self):
+
+        super().display()
+
+        print("Language:", self.language)
+
+
+class Manager(Employee):
+
+    def __init__(self, name, salary, team_size):
+
+        super().__init__(name, salary)
+
+        self.team_size = team_size
+
+    def display(self):
+
+        super().display()
+
+        print("Team Size:", self.team_size)
+
+
+dev = Developer("Anshul", 60000, "Python")
+
+manager = Manager("Rahul", 90000, 10)
+
+
+print("Developer Details:")
+dev.display()
+
+print("\nManager Details:")
+manager.display()
+
