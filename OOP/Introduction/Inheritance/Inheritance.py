@@ -270,57 +270,61 @@
 
 
 # Practical Project: Employee Management System
-class Employee:
+# class Employee:
 
-    def __init__(self, name, salary):
+#     def __init__(self, name, salary):
 
-        self.name = name
-        self.salary = salary
+#         self.name = name
+#         self.salary = salary
 
-    def display(self):
+#     def display(self):
 
-        print("Employee:", self.name)
-        print("Salary:", self.salary)
-
-
-class Developer(Employee):
-
-    def __init__(self, name, salary, language):
-
-        super().__init__(name, salary)
-
-        self.language = language
-
-    def display(self):
-
-        super().display()
-
-        print("Language:", self.language)
+#         print("Employee:", self.name)
+#         print("Salary:", self.salary)
 
 
-class Manager(Employee):
+# class Developer(Employee):
 
-    def __init__(self, name, salary, team_size):
+#     def __init__(self, name, salary, language):
 
-        super().__init__(name, salary)
+#         super().__init__(name, salary)
 
-        self.team_size = team_size
+#         self.language = language
 
-    def display(self):
+#     def display(self):
 
-        super().display()
+#         super().display()
 
-        print("Team Size:", self.team_size)
-
-
-dev = Developer("Anshul", 60000, "Python")
-
-manager = Manager("Rahul", 90000, 10)
+#         print("Language:", self.language)
 
 
-print("Developer Details:")
-dev.display()
+# class Manager(Employee):
 
-print("\nManager Details:")
-manager.display()
+#     def __init__(self, name, salary, team_size):
+
+#         super().__init__(name, salary)
+
+#         self.team_size = team_size
+
+#     def display(self):
+
+#         super().display()
+
+#         print("Team Size:", self.team_size)
+
+
+# dev = Developer("Anshul", 60000, "Python")
+
+# manager = Manager("Rahul", 90000, 10)
+
+
+# print("Developer Details:")
+# dev.display()
+
+# print("\nManager Details:")
+# manager.display()
+
+
+# Encapsulation in Python
+
 
