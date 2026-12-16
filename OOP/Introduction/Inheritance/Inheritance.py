@@ -365,3 +365,23 @@
 # print(student._age)
 # 
 
+
+# Private Members (__)
+# class Student:
+
+#     def __init__(self, name, marks):
+#         self.name = name
+#         self.__marks = marks
+
+#     def display(self):
+#         print("Name:", self.name)
+#         print("Marks:", self.__marks)
+
+
+# student = Student("Anshul", 95)
+
+# student.display()
+
+# print(student.__marks)
+# 
+
