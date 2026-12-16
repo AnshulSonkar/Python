@@ -343,3 +343,25 @@
 # 
 
 
+# Protected Members (_)
+# class Student:
+
+#     def __init__(self, name, age):
+#         self.name = name
+#         self._age = age
+
+
+# class CollegeStudent(Student):
+
+#     def display(self):
+#         print("Name:", self.name)
+#         print("Age:", self._age)
+
+
+# student = CollegeStudent("Anshul", 21)
+
+# student.display()
+
+# print(student._age)
+# 
+
