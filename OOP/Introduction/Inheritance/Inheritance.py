@@ -326,5 +326,6 @@
 
 
 # Encapsulation in Python
+# Public Members
 
 
