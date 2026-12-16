@@ -385,3 +385,35 @@
 # print(student.__marks)
 # 
 
+
+# Getter and Setter Methods
+# class Student:
+
+#     def __init__(self, marks):
+#         self.__marks = marks
+
+#     # Getter
+#     def get_marks(self):
+#         return self.__marks
+
+#     # Setter
+#     def set_marks(self, marks):
+
+#         if 0 <= marks <= 100:
+#             self.__marks = marks
+#         else:
+#             print("Invalid Marks!")
+
+
+# student = Student(85)
+
+# print("Old Marks:", student.get_marks())
+
+# student.set_marks(95)
+
+# print("New Marks:", student.get_marks())
+
+# student.set_marks(150)
+# 
+# 
+
