@@ -473,3 +473,7 @@
 # print("\nFinal Balance:", account.balance)
 
 
+# Polymorphism means one name, many forms.
+# In Python, the same method, function or operator can behave differently depending on the object or data it works with.
+
+
