@@ -540,3 +540,23 @@
 
 
 # Variable-Length Arguments (*args)
+# class Calculator:
+
+#     def add(self, *args):
+
+#         total = 0
+
+#         for num in args:
+#             total += num
+
+#         return total
+
+
+# obj = Calculator()
+
+# print(obj.add(10, 20))
+
+# print(obj.add(10, 20, 30))
+
+# print(obj.add(10, 20, 30, 40))
+# 
