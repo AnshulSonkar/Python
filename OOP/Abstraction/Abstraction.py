@@ -39,3 +39,6 @@ cat = Cat()
 
 dog.sound()
 cat.sound()
+
+
+# Abstract class with constructor
