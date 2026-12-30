@@ -42,3 +42,40 @@ cat.sound()
 
 
 # Abstract class with constructor
+from abc import ABC, abstractmethod
+
+class Vehicle(ABC):
+
+    def __init__(self, brand):
+        self.brand = brand
+
+    def show_brand(self):
+        print("Brand:", self.brand)
+
+    @abstractmethod
+    def start(self):
+        pass
+
+
+class Car(Vehicle):
+
+    def start(self):
+        print("Car starts with a key")
+
+
+class Bike(Vehicle):
+
+    def start(self):
+        print("Bike starts with a button")
+
+
+car = Car("Toyota")
+bike = Bike("Honda")
+
+car.show_brand()
+car.start()
+
+print()
+
+bike.show_brand()
+bike.start()
