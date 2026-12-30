@@ -82,3 +82,21 @@ bike.start()
 
 
 # Abstract Method with a body
+from abc import ABC, abstractmethod
+
+class Employee(ABC):
+
+    @abstractmethod
+    def work(self):
+        print("Employee is working")
+
+
+class Developer(Employee):
+
+    def work(self):
+        super().work()
+        print("Developer is writing Python code")
+
+
+dev = Developer()
+dev.work()
