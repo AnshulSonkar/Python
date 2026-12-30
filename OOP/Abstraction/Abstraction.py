@@ -10,3 +10,6 @@ class Animal(ABC):
 
 # This will produce an error:
 # animal = Animal()
+
+
+# Abstract Method
