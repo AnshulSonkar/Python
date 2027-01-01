@@ -24,3 +24,6 @@ cat = Cat()
 animal.sound()
 dog.sound()
 cat.sound()
+
+
+# Method Overriding Using super()
