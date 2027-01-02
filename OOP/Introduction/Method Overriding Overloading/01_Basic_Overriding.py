@@ -73,3 +73,16 @@
 
 # Method Overloading
 # Python does not support traditional method overloading through multiple definitions of the same method name in a class.
+# class Calculator:
+
+#     def add(self, a, b):
+#         return a + b
+
+#     def add(self, a, b, c):
+#         return a + b + c
+
+
+# calc = Calculator()
+
+# print(calc.add(10, 20))
+# 
