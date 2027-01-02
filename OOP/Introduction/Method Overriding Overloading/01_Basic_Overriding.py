@@ -100,3 +100,6 @@
 # print(calc.add(10, 20))
 # print(calc.add(10, 20, 30))
 # 
+
+
+# Using args*
