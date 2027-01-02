@@ -124,4 +124,23 @@
 
 
 # Using Conditional logic
+# class Calculator:
 
+#     def add(self, a, b=None, c=None):
+
+#         if b is None:
+#             return a
+
+#         elif c is None:
+#             return a + b
+
+#         else:
+#             return a + b + c
+
+
+# calc = Calculator()
+
+# print(calc.add(10))
+# print(calc.add(10, 20))
+# print(calc.add(10, 20, 30))
+# 
